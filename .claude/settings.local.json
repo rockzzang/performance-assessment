@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-Command *)",
+      "PowerShell(Get-ChildItem *)",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\USER\" -Directory | Select-Object Name; Get-ChildItem \"C:\\\\Users\\\\USER\\\\AppData\\\\Local\" -Directory | Where-Object { $_.Name -match 'node|nvm|fnm' } | Select-Object Name)",
+      "Bash(npm install *)"
+    ]
+  }
+}
